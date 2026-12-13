@@ -1,0 +1,4 @@
+# The "api" function checks the user's login itself (Hono middleware),
+# because the Google OAuth callback and the Tally webhook arrive without one.
+[functions.api]
+verify_jwt = false
